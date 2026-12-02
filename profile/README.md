@@ -4,7 +4,7 @@
 
 We build developer tools that connect AI to real infrastructure, with people in control.
 
-[Website](https://gaterook.com) · [GateRook](https://github.com/msrv-ai/gaterook) · [Questions and feedback](https://github.com/msrv-ai/gaterook/issues)
+[Website](https://gaterook.com) · [GateRook](https://github.com/msrv-ai/gaterook) · [Questions and feedback](https://github.com/gaterook/gaterook/issues)
 
 ## GateRook
 
